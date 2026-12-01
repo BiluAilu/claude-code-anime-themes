@@ -22,3 +22,6 @@ A midnight-blue anime look for the Claude desktop app, mixing Yato's calm shrine
 
 ## With more than one theme installed
 Only one theme draws at a time. Each theme mod notes which backdrop was drawn last and hides its own status band and toasts while another theme is the one on screen. The band updates at the next turn or tool event after you switch, and in the terminal (which draws no backdrop) every installed theme's band shows.
+
+## Disclaimer
+This is an unofficial fan work. It is not affiliated with, endorsed by or sponsored by the creators, publishers or rights holders of Noragami or Hunter x Hunter. Series and character names belong to their respective owners. The MIT license covers the code and grants no rights to those names or characters.
